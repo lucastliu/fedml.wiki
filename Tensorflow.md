@@ -16,4 +16,8 @@ View this [presentation](https://github.com/lucastliu/fedml/blob/main/tensorflow
 
 ## Tensorflow and Federated Learning
 
-Unfortunately, outside of simulation, Tensorflow does not currently support **on-device training** in their light deployments, which would be very useful for a [Federated Learning](https://github.com/lucastliu/fedml/wiki/Federated-Learning) system. The ability to train on edge devices is a key component of an edge based FedML setup.
+Unfortunately, outside of simulation, Tensorflow does not currently support **on-device training** in their lite deployments, which would be very useful for a [Federated Learning](https://github.com/lucastliu/fedml/wiki/Federated-Learning) system. The ability to train on edge devices is a key component of an edge based FedML setup.
+
+There is an offering named [Tensorflow Select](https://www.tensorflow.org/lite/guide/ops_select) that enables a custom TFLite build with increased feature set, and even custom operators. Mathematically, the operations required for training could be imported in this way, but fundamentally, **TFLite has no concept of training, since it is inference-only targeted**.
+
+On the bright side, on-device training is on the [TFLite Roadmap](https://www.tensorflow.org/lite/guide/roadmap) as a future feature, and development of edge targeted applications is an active area of research.

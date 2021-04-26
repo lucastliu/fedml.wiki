@@ -21,3 +21,7 @@ Unfortunately, outside of simulation, Tensorflow does not currently support **on
 There is an offering named [Tensorflow Select](https://www.tensorflow.org/lite/guide/ops_select) that enables a custom TFLite build with increased feature set, and even custom operators. Mathematically, the operations required for training could be imported in this way, but fundamentally, **TFLite has no concept of training, since it is inference-only targeted**.
 
 On the bright side, on-device training is on the [TFLite Roadmap](https://www.tensorflow.org/lite/guide/roadmap) as a future feature, and development of edge targeted applications is an active area of research.
+
+## Benchmarking
+
+Tensorflow includes a [benchmarking tool](https://github.com/tensorflow/benchmarks) which is useful for profiling in a standard and reproducible manner. This tool breaks down a given tf model's inference down to specific layers and operator types for in-depth analysis. Tensorflow also includes [official models](https://github.com/tensorflow/models/tree/master/official) to use when running benchmarks. [TensorBoard](https://www.tensorflow.org/tensorboard) is also a very powerful visualization tool for analysis of tf models.

@@ -12,3 +12,8 @@ View this [presentation](https://github.com/lucastliu/fedml/blob/main/tensorflow
 [Tensorflow Lite](https://www.tensorflow.org/lite) is a more lightweight version useful for deploying on edge devices such as RPi or smartphones
 
 [Tensorflow Lite Micro](https://www.tensorflow.org/lite/microcontrollers) pushes the limits of a lean **inference-only** version with minimal footprint
+
+
+## Tensorflow and Federated Learning
+
+Unfortunately, outside of simulation, Tensorflow does not currently support **on-device training** in their light deployments, which would be very useful for a [Federated Learning](https://github.com/lucastliu/fedml/wiki/Federated-Learning) system. The ability to train on edge devices is a key component of an edge based FedML setup.

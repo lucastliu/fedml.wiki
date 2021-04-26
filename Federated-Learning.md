@@ -2,21 +2,24 @@
 
 "A machine learning technique that trains an algorithm across multiple decentralized edge devices or servers holding local data samples, without exchanging them. This approach stands in contrast to traditional centralized machine learning techniques where all the local datasets are uploaded to one server, as well as to more classical decentralized approaches which often assume that local data samples are identically distributed.
 
-Federated learning enables multiple actors to build a common, robust machine learning model without sharing data, thus allowing to address critical issues such as data privacy, data security, data access rights and access to heterogeneous data." -- [Federated Learning, Wikipedia](https://en.wikipedia.org/wiki/Federated_learning)
+Federated learning enables multiple actors to build a common, robust machine learning model without sharing data, thus allowing to address critical issues such as data privacy, data security, data access rights and access to heterogeneous data." 
+
+-- [Federated Learning, Wikipedia](https://en.wikipedia.org/wiki/Federated_learning)
 
 ## Why Federated Learning?
 
-Federated learning has several advantages of "traditional centralized machine learning."
+Federated learning has several advantages over "traditional centralized machine learning."
 
-Here is a non-exhaustive list:
+Here are two popular advantages:
 
 ### Privacy
 
-### Latency
+In FedML, edge devices do not share their private data samples. Instead, they influence an overarching model by various weight updating techniques. In this way, FedML seeks to build models that can benefit from everyone's data without directly exposing everyone's private data.
 
 ### Personalization
 
-### 
+Rather than having a single global model that everyone uses, a FedML system may enable local devices to exert some degree of personalization, allowing for increased accuracy for each local edge device. Edge devices may still contribute to a global model, but have the freedom to further hone in on individual data.
+
 
 ## Types of Federated Learning
 

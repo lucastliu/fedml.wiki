@@ -49,11 +49,11 @@ The simplest approach is to simply weight every node equally and average the con
 
 ### The Trust Problem
 
-This is a challenge inherited from distributed systems in general. Who do we trust in a Federated Learning system? Do the edge devices trust a "central authority" that aggregates inputs and forms a global model? Does a central authority always trust edge nodes to make honest parameter updates? What if a malicious player attempts to attack the system by providing deliberately curated data to either influence the global model, or discover information about other edge devices data (which should be private)?
+This is a challenge inherited from distributed systems in general. Who do we trust in a Federated Learning system? Do the edge devices trust a "central authority" that aggregates inputs and forms a global model? Does a central authority always trust edge nodes to make honest parameter updates? What if a malicious player attempts to attack the system by providing deliberately curated "weight updates" to either influence the global model, or discover information about other edge devices data (which should be private)?
 
 ### The Labelling Problem
 
-With a centralized system, one might have a curated repository of labelled data beforehand to train on. However, in an edge based system, it may not be possible for edge devices to collect new data points and be expected to have good classification labels for the new data.
+With a centralized system, one might have a curated repository of labelled data beforehand to train on. However, in an edge based system, it may not be possible for edge devices to collect new data points and be expected to have good classification labels for the new data. We may also not trust edge devices to generate labels even where this is possible.
 
 One clever approach to this problem involves having edge devices only perform unsupervised learning to "learn a feature space," while leaving the supervised task to a central authority.
 

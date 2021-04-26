@@ -30,6 +30,6 @@ As defined in [Federated Machine Learning: Concept and Applications, Q. Yang 201
 
 These two categories are not mutually exclusive. The aforementioned paper defines a mix of these two as "Transfer Learning."
 
-# Learn More
+## Learn More
 
 Please visit the [Papers](https://github.com/lucastliu/fedml/wiki/Papers) section of this wiki for a list of relevant papers for further reading.

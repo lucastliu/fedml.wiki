@@ -1,24 +1,24 @@
-# What is Federated Learning?
+## What is Federated Learning?
 
 "A machine learning technique that trains an algorithm across multiple decentralized edge devices or servers holding local data samples, without exchanging them. This approach stands in contrast to traditional centralized machine learning techniques where all the local datasets are uploaded to one server, as well as to more classical decentralized approaches which often assume that local data samples are identically distributed.
 
 Federated learning enables multiple actors to build a common, robust machine learning model without sharing data, thus allowing to address critical issues such as data privacy, data security, data access rights and access to heterogeneous data." -- [Federated Learning, Wikipedia](https://en.wikipedia.org/wiki/Federated_learning)
 
-# Why Federated Learning?
+## Why Federated Learning?
 
 Federated learning has several advantages of "traditional centralized machine learning."
 
 Here is a non-exhaustive list:
 
-## Privacy
+### Privacy
 
-## Latency
+### Latency
 
-## Personalization
+### Personalization
 
-## 
+### 
 
-# Types of Federated Learning
+## Types of Federated Learning
 
 ![learningtypes](https://github.com/lucastliu/fedml/blob/main/media/h_v_fed_ml.png)
 
@@ -30,6 +30,6 @@ As defined in [Federated Machine Learning: Concept and Applications, Q. Yang 201
 
 These two categories are not mutually exclusive. The aforementioned paper defines a mix of these two as "Transfer Learning."
 
-## Learn More
+#### Learn More
 
 Please visit the [Papers](https://github.com/lucastliu/fedml/wiki/Papers) section of this wiki for a list of relevant papers for further reading.

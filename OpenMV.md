@@ -39,3 +39,10 @@ Second, simply connect your Cam H7 via USB to your host device, launch the IDE, 
 ## Test Results
 
 A set of tests was run on various MNIST inference models at varying resolutions. The FPS (including inference time) was noted. These test results can be found [here](https://github.com/lucastliu/fedml/blob/main/h7_cam_results.xlsx)
+
+High-Level Conclusions:
+
+* The Cam H7 Plus is much more capable than the older Cam H7
+* Running in production is much faster than running through the IDE (which introduces significant slowdown)
+* To a certain point, reducing the resolution will improve framerate
+* Of course, heavier models will take longer to compute inference for, thus lowering FPS

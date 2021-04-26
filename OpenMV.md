@@ -1,0 +1,1 @@
+"The OpenMV project is about creating low-cost, extensible, Python powered, machine vision modules and aims at becoming the "Arduino of Machine Vision" " - [OpenMV Homepage](https://openmv.io/)

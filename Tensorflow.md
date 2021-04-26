@@ -8,5 +8,7 @@ View this [presentation](https://github.com/lucastliu/fedml/blob/main/tensorflow
 ## Tensorflow Types
 
 [Tensorflow Federated](https://www.tensorflow.org/federated) allows for easier **simulation** of FedML systems.
+
 [Tensorflow Lite](https://www.tensorflow.org/lite) is a more lightweight version useful for deploying on edge devices such as RPi or smartphones
+
 [Tensorflow Lite Micro](https://www.tensorflow.org/lite/microcontrollers) pushes the limits of a lean **inference-only** version with minimal footprint
